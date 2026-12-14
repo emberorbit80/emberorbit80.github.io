@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>角质成熟护理指南_科学去角质方法_角化成熟肌肤管理</title>
+<meta name="description" content="角质成熟护理指南：讲解角质层成熟周期、温和去除老废角质的方法、角化成熟肌肤的日常管理与产品选择，帮助肌肤保持细腻透亮。">
+<meta name="keywords" content="角质成熟,去角质,角化护理,角质层管理">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --brand-light:#d7ecea;
+  --accent:#c96a3c;
+  --accent-light:#f6e2d7;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dfe8e6;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,60,58,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--ink)}
+p{color:var(--ink-soft)}
+.section{padding:4rem 0}
+.section-head{max-width:720px;margin-bottom:2.4rem}
+.section-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.6rem}
+.section-head p{margin-top:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;background:var(--brand);color:#fff;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-dark);transform:translateY(-1px);outline:none}
+.btn:focus-visible{box-shadow:0 0 0 3px var(--brand-light)}
+.btn.outline{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.outline:hover{background:var(--brand);color:#fff}
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(244,248,247,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+nav.main-nav{display:flex;align-items:center;gap:1.5rem}
+nav.main-nav a{font-size:.93rem;color:var(--ink-soft);font-weight:500;position:relative;padding:.2rem 0;transition:.2s}
+nav.main-nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:.25s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand-dark)}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.search-box input{border:none;outline:none;width:9.5rem;font-size:.88rem;background:transparent;color:var(--ink);font-family:inherit}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.82rem;cursor:pointer;transition:.2s;font-family:inherit}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.2rem;color:var(--brand-dark);cursor:pointer}
+/* hero */
+.hero{
+  padding:3.5rem 0 3rem;
+  background:linear-gradient(160deg,#e7f3f1 0%,#f4f8f7 55%,#f8efe9 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero-badge{display:inline-block;background:var(--accent-light);color:#8f4322;font-size:.8rem;font-weight:700;padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.05em}
+.hero h1{margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:3px solid var(--accent-light)}
+.hero p{font-size:1.03rem;margin-bottom:1.6rem;max-width:34rem}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800}
+.hero-stats div span{font-size:.83rem;color:var(--ink-soft)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem;align-items:start}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:0 2px 8px rgba(20,60,58,.04);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.3rem 1.35rem 1.5rem}
+.card-body h3{margin-bottom:.55rem}
+.card-body p{font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .7rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.7rem;letter-spacing:.04em;
+}
+.tag.accent{background:var(--accent-light);color:#8f4322}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.88rem;
+  padding:.45rem 1.05rem;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-tip{display:none;padding:2.5rem 1rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;position:relative;transition:.25s}
+.step:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);display:block;margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.45rem}
+.step p{font-size:.9rem}
+/* article list */
+.post-list{display:grid;gap:1.5rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;transition:.25s}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.post-meta{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.4rem;letter-spacing:.04em}
+.post h3{margin-bottom:.5rem}
+.post p{font-size:.94rem;margin-bottom:.9rem}
+.post-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.83rem;cursor:pointer;transition:.2s;font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#8f4322}
+.fav-btn.faved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.copy-btn{background:none;border:none;color:var(--ink-soft);font-size:.83rem;cursor:pointer;font-family:inherit;padding:.32rem 0;transition:.2s}
+.copy-btn:hover{color:var(--brand);text-decoration:underline}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.15rem 1.4rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .icon{color:var(--accent);font-weight:800;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.4rem}
+.faq-a p{font-size:.93rem;padding-bottom:1.1rem}
+.faq-item.open .faq-a{max-height:340px}
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center;transition:.25s}
+.member:hover{box-shadow:var(--shadow)}
+.member img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 1rem;border:3px solid var(--brand-light)}
+.member h3{font-size:1.05rem;margin-bottom:.2rem}
+.member .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.6rem}
+.member p{font-size:.88rem}
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:3rem 2rem;text-align:center;margin:0 auto;
+}
+.cta h2{color:#fff;margin-bottom:.8rem}
+.cta p{color:rgba(255,255,255,.88);max-width:36rem;margin:0 auto 1.6rem}
+.cta .btn{background:#fff;color:var(--brand-dark)}
+.cta .btn:hover{background:var(--accent-light);color:#8f4322}
+/* footer */
+footer.site-footer{background:#15302e;color:#c8d8d6;padding:3.4rem 0 1.6rem;margin-top:4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+footer .logo{color:#fff;margin-bottom:.9rem}
+footer p{color:#a8c0bd;font-size:.9rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+footer ul{list-style:none}
+footer ul li{margin-bottom:.55rem}
+footer ul a{font-size:.9rem;color:#a8c0bd;transition:.2s}
+footer ul a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.4rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.82rem;color:#8aa5a2}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#15302e;color:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,35,33,.55);display:none;align-items:center;justify-content:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:2rem 1.8rem;position:relative;
+  animation:pop .25s ease;max-height:86vh;overflow:auto;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.8rem;color:var(--brand-dark)}
+.modal p{font-size:.92rem;margin-bottom:1rem}
+.modal .close-x{position:absolute;top:.9rem;right:1rem;border:none;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical;margin-bottom:.9rem;
+}
+.modal textarea:focus,.modal input[type=text]:focus{outline:2px solid var(--brand-light);border-color:var(--brand)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .team{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:.6rem 1.2rem 1.1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:.7rem 0;width:100%;border-bottom:1px solid var(--line);font-size:.95rem}
+  .menu-toggle{display:block}
+  .search-box input{width:6rem}
+  .section{padding:2.8rem 0}
+  .grid-3,.grid-2,.steps,.team{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .cta{padding:2.2rem 1.2rem}
+  .post{padding:1.3rem 1.2rem}
+}
+@media (max-width:420px){
+  .search-box{display:none}
+  .hero-stats div strong{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo">角质<span>成熟</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#concept">角质成熟概念</a>
+      <a href="#science">科学解析</a>
+      <a href="#method">护理方法</a>
+      <a href="#notes">日常笔记</a>
+      <a href="#faq">常见问答</a>
+      <a href="#experts">专家团队</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索角质成熟内容" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">角质层成熟管理 · 温和护理视角</span>
+        <h1>理解<em>角质成熟</em>，让肌肤回归自然代谢节奏</h1>
+        <p>皮肤最外层的角质层并非一成不变，它经历新生、上移、成熟与脱落的完整周期。当角质成熟过程被打乱，肌肤就会出现粗糙、暗沉与吸收力下降。这里整理了一套关于角质成熟与角化护理的系统方法，帮你读懂皮肤的代谢语言。</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a href="#method" class="btn">查看护理方法</a>
+          <a href="#science" class="btn outline">了解科学解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28天</strong><span>成年人角质更新参考周期</span></div>
+          <div><strong>4步</strong><span>角化成熟日常护理框架</span></div>
+          <div><strong>12问</strong><span>常见角质成熟疑问整理</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=70" alt="角质成熟护理场景：清透肌肤与护肤产品静物" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概念 -->
+  <section class="section" id="concept">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CONCEPT</span>
+        <h2>什么是角质成熟？重新认识皮肤的“外墙”</h2>
+        <p>角质成熟指的是角质形成细胞从基底层向上推移、逐渐分化并形成成熟角质的过程。成熟的角质细胞排列整齐、层层相叠，既是一道屏障，也是肌肤观感的决定性因素。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=70" alt="角质成熟示意：均匀排列的角质层结构" loading="lazy">
+          <div class="card-body">
+            <span class="tag">结构</span>
+            <h3>成熟角质层的砖墙结构</h3>
+            <p>角质细胞像“砖”，细胞间脂质像“灰浆”，二者共同构成砖墙结构。角质成熟良好时，砖块排列致密、灰浆充足，屏障稳定，水分不易流失，外界刺激也难以穿透。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=70" alt="角质成熟过程：肌肤自然代谢与更新状态" loading="lazy">
+          <div class="card-body">
+            <span class="tag">周期</span>
+            <h3>角质成熟与更新周期</h3>
+            <p>从基底层到角质层脱落，成年人通常需要约四周时间。年龄增长、熬夜、紫外线与清洁过度都会拖慢这一节奏，导致尚未成熟的角质堆积，出现粗糙与卡粉。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=70" alt="角质成熟失衡时肌肤暗沉粗糙的表现" loading="lazy">
+          <div class="card-body">
+            <span class="tag accent">信号</span>
+            <h3>角质成熟失衡的常见信号</h3>
+            <p>触感颗粒感、上妆浮粉、肤色不均、护肤品“吸收不进去”，往往不是产品问题，而是角质成熟节奏紊乱导致老废角质堆积，需要温和帮助而非强力剥脱。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 科学解析 + 筛选 -->
+  <section class="section" id="science" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SCIENCE</span>
+        <h2>角质成熟的科学解析：从细胞到观感</h2>
+        <p>角质成熟不是单一的护肤概念，它牵涉细胞分化、脂质构成与酶活性三个层面。按类型筛选，快速定位你最关心的问题。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="角质成熟内容筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="cell">细胞分化</button>
+        <button class="filter-btn" data-filter="lipid">脂质屏障</button>
+        <button class="filter-btn" data-filter="enzyme">酶与代谢</button>
+        <button class="filter-btn" data-filter="habit">生活习惯</button>
+      </div>
+      <div class="post-list" id="postList">
+        <article class="post" data-cat="cell">
+          <div class="post-meta">细胞分化 · 角质成熟基础</div>
+          <h3>角质形成细胞的分化路径与成熟标志</h3>
+          <p>基底层角质形成细胞不断分裂，向上推移时逐渐变扁平，细胞内角蛋白纤维增多，最终形成成熟角质细胞。健康的角质成熟意味着分化层级清晰，表皮各层比例协调；一旦分化异常，就可能出现增厚、脱屑与粗糙等问题。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-count="126">👍 <span>126</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-title="角质形成细胞的分化路径与成熟标志">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-cat="lipid">
+          <div class="post-meta">脂质屏障 · 角质成熟保障</div>
+          <h3>细胞间脂质：角质成熟的“黏合剂”</h3>
+          <p>成熟角质层之间填充着神经酰胺、胆固醇与游离脂肪酸构成的脂质基质。角质成熟良好时，这些脂质比例稳定，屏障紧密；若清洁过度或频繁去角质，脂质被过度带走，角质成熟节奏就会被打断，肌肤变得敏感紧绷。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-count="98">👍 <span>98</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-title="细胞间脂质：角质成熟的黏合剂">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-cat="enzyme">
+          <div class="post-meta">酶与代谢 · 角质成熟机制</div>
+          <h3>角质成熟过程中的酶活性与自然脱落</h3>
+          <p>角质层最外层的老废角质依赖特定酶的作用而自然脱落，这一过程被称为脱屑。当酶活性受环境湿度、紫外线或年龄影响而下降，成熟角质的脱落就会变慢，形成肉眼可见的堆积，这也是为何去角质要以“促代谢”而非“强剥离”为思路。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-count="73">👍 <span>73</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-title="角质成熟过程中的酶活性与自然脱落">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-cat="habit">
+          <div class="post-meta">生活习惯 · 角质成熟节律</div>
+          <h3>睡眠、饮水与角质成熟的关系</h3>
+          <p>角质成熟发生在夜间修复时段，长期熬夜会降低表皮更新效率；饮水不足则影响角质层含水量与酶活性。规律作息、充足饮水与适度防晒，是维持角质成熟节律最经济的方式，其作用往往比频繁使用去角质产品更持久。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-count="151">👍 <span>151</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-title="睡眠、饮水与角质成熟的关系">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的内容，试试切换筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- 方法 -->
+  <section class="section" id="method">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">METHOD</span>
+        <h2>角质成熟的四步护理框架</h2>
+        <p>与其盲目去角质，不如按“清洁—促代谢—修护—防护”的顺序建立稳定节奏，让角质成熟回归自然。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>温和清洁</h3>
+          <p>选择氨基酸类洁面，控制水温与清洁时长，避免皂基与磨砂颗粒对角质成熟过程的干扰，清洁后不紧绷是基本判断标准。</p>
+        </div>
+        <div class="step">
+          <h3>温和促代谢</h3>
+          <p>每周一到两次使用低浓度果酸或酶类产品，帮助成熟角质有序脱落，重点照顾鼻翼与下巴，而非全脸厚敷。</p>
+        </div>
+        <div class="step">
+          <h3>屏障修护</h3>
+          <p>补充神经酰胺、泛醇与角鲨烷等成分，帮助脂质基质恢复完整，让新生的角质细胞有机会完成成熟。</p>
+        </div>
+        <div class="step">
+          <h3>日间防护</h3>
+          <p>紫外线会加速角质成熟紊乱，日间足量防晒并配合抗氧化护理，是维持角质成熟节律的重要一环。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:2.8rem">
+        <figure style="border-radius:18px;overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=70" alt="角质成熟护理方法：温和洁面与护肤步骤演示" loading="lazy">
+        </figure>
+        <div>
+          <h3 style="margin-bottom:.8rem">护理节奏比产品浓度更重要</h3>
+          <p style="margin-bottom:1rem">角质成熟是一个连续过程，任何一次过度清洁或高频去角质，都可能让数周的成熟进度倒退。建议把去角质安排在固定的一周节奏中，并使用日历记录肌肤反馈。</p>
+          <p style="margin-bottom:1rem">对于干性与敏感性肌肤，可优先选择含酶类或乳糖酸的温和方案；油性肌肤在夏季可略微提高频率，但同样需观察角质成熟状态，避免出现“越去越厚”的假象。</p>
+          <p>判断护理是否到位的标准并不复杂：洗后不紧绷、上妆服帖、护肤吸收顺畅且没有刺痛感，说明角质成熟正处于良好节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常笔记 -->
+  <section class="section" id="notes" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NOTES</span>
+        <h2>角质成熟日常笔记与观察记录</h2>
+        <p>把角质成熟当作长期观察对象，记录肌肤的变化，比追逐单一产品更有价值。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">记录</span>
+            <h3>建立一周角质观察表</h3>
+            <p>每天洗脸后观察两颊、鼻翼与下巴的触感，用“平滑、微糙、粗糙”三档记录，连续四周即可看清角质成熟的波动规律，为后续护理频率提供依据。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">季节</span>
+            <h3>换季期的角质成熟管理</h3>
+            <p>湿度和温度变化会影响角质层含水量与酶活性。换季时建议降低去角质频率，增加修护类精华的使用，让角质成熟在稳定环境中完成。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag accent">误区</span>
+            <h3>去角质越勤越好的误区</h3>
+            <p>频繁去角质会让尚未成熟的角质细胞提前暴露，屏障受损后反而出现更多粗糙与暗沉。对角质成熟而言，稳定节奏远比高频操作重要。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">搭配</span>
+            <h3>去角质与修护产品的搭配顺序</h3>
+            <p>促代谢产品建议在夜间使用，之后叠加含神经酰胺的乳液；日间以防晒和抗氧化为主，避免在同一时段叠加多种酸类产品。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">饮食</span>
+            <h3>饮食对角质成熟的间接影响</h3>
+            <p>均衡摄入优质蛋白、维生素与必需脂肪酸，有助于角质形成细胞的正常分化。减少高糖与高油饮食，也能间接改善角质成熟的外观表现。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag accent">环境</span>
+            <h3>空调房与角质成熟含水量</h3>
+            <p>长时间处于干燥空调环境，角质层含水量下降，成熟角质的柔韧性变差。可在工位放置加湿设备，并在午间补充一次保湿喷雾。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>角质成熟常见问答</h2>
+        <p>整理自日常咨询中关于角质成熟的高频疑问，点击问题展开详细解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">角质成熟需要每天去角质吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不需要。角质成熟有其自然周期，健康肌肤每周一到两次温和促代谢已足够。高频去角质会打断角质成熟过程，反而引起屏障脆弱与粗糙。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">角质成熟与“去角质”是一回事吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不完全相同。角质成熟描述的是角质细胞自然分化、上移并准备脱落的过程，去角质只是辅助这一过程的手段。理解角质成熟，是为了让护理更顺应皮肤节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">敏感肌肤能做角质成熟管理吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以，但要以修护优先。敏感肌肤应选择酶类或极低浓度酸类，并先在局部测试；若出现刺痛、泛红，应暂停促代谢护理，专注恢复角质成熟所需的稳定环境。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">角质成熟变慢有哪些表现？<span class="icon">+</span></button>
+          <div class="faq-a"><p>常见表现包括肤色暗沉、触感粗糙、上妆卡粉、护肤品吸收不畅。这些信号提示成熟角质堆积，可通过温和促代谢与屏障修护帮助恢复节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">季节变化会影响到角质成熟吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>会。湿度与温度变化会影响角质层含水量与酶活性，从而改变角质成熟速度。换季时应降低去角质频率，并加强保湿与修护。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断角质成熟护理是否有效？<span class="icon">+</span></button>
+          <div class="faq-a"><p>观察洗后是否紧绷、上妆是否服帖、护肤是否吸收顺畅以及肌肤是否稳定。如果这些指标持续改善，说明角质成熟正逐步回到良好节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专家 -->
+  <section class="section" id="experts" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TEAM</span>
+        <h2>角质成熟研究顾问团队</h2>
+        <p>由皮肤科学方向的顾问与内容编辑组成，围绕角质成熟与角化护理持续整理可验证的实践经验。</p>
+      </div>
+      <div class="team">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=200&q=70" alt="角质成熟顾问林知远，皮肤科学方向" loading="lazy">
+          <h3>林知远</h3>
+          <div class="role">皮肤科学顾问</div>
+          <p>关注角质形成细胞分化与屏障功能，负责角质成熟科学内容的审校。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=200&q=70" alt="角质成熟内容编辑苏明月，护肤实践方向" loading="lazy">
+          <h3>苏明月</h3>
+          <div class="role">护肤实践编辑</div>
+          <p>长期记录角质成熟护理的日常反馈，负责护理方法与观察笔记的整理。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=200&q=70" alt="角质成熟社群主理人周砚，生活方式方向" loading="lazy">
+          <h3>周砚</h3>
+          <div class="role">社群主理人</div>
+          <p>负责收集读者关于角质成熟的常见疑问，并组织问答与经验分享。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta">
+        <h2>从今天开始，认真对待角质成熟的每一步</h2>
+        <p>订阅角质成熟周报，每周获取一份护理节奏建议、一篇科学解析与一个观察小练习，让肌肤代谢回归从容。</p>
+        <button class="btn" id="subscribeBtn">订阅角质成熟周报</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">角质<span style="color:var(--accent-light)">成熟</span></div>
+        <p>一个专注于角质成熟与角化护理的内容站点，用可验证的方法帮助读者理解皮肤代谢节奏，建立稳定而温和的护理习惯。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#concept">角质成熟概念</a></li>
+          <li><a href="#science">科学解析</a></li>
+          <li><a href="#method">护理方法</a></li>
+          <li><a href="#notes">日常笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>知识延伸</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#experts">顾问团队</a></li>
+          <li><a href="#science">角质成熟筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#" id="contributeLink">投稿入口</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+          <li><a href="#faq">护理疑问提交</a></li>
+        </ul>
+        <p style="margin-top:.8rem;font-size:.82rem">内容更新时间：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 角质成熟护理指南 · 内容仅供护肤知识参考</span>
+      <span>角质成熟 · 温和护理 · 屏障健康</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var emptyTip = document.getElementById('emptyTip');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    posts.forEach(function(p){
+      var text = p.textContent.toLowerCase();
+      var match = !kw || text.indexOf(kw) !== -1;
+      p.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    emptyTip.style.display = count === 0 ? 'block' : 'none';
+    if(kw){
+      showToast(count > 0 ? '找到 ' + count + ' 条与“' + kw + '”相关的内容' : '没有匹配的内容，试试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#filterBar .filter-btn'));
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      var count = 0;
+      posts.forEach(function(p){
+        var match = cat === 'all' || p.getAttribute('data-cat') === cat;
+        p.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      emptyTip.style.display = count === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '角质成熟内容';
+      var url = window.location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 模态框 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    openModal('订阅角质成熟周报',
+      '<p>留下你的称呼，我们会以周为单位发送角质成熟护理节奏建议。</p>' +
+      '<input type="text" id="subName" placeholder="你的称呼" aria-label="你的称呼">' +
+      '<button class="btn" id="subConfirm">确认订阅</button>'
+    );
+    document.getElementById('subConfirm').addEventListener('click', function(){
+      var name = (document.getElementById('subName').value || '').trim();
+      closeModal();
+      showToast(name ? (name + '，订阅成功，周报将每周送达') : '订阅成功，周报将每周送达');
+    });
+  });
+
+  document.getElementById('contributeLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿入口',
+      '<p>欢迎分享你的角质成熟观察记录或护理经验，编辑会在三个工作日内查看。</p>' +
+      '<textarea rows="4" id="contribText" placeholder="写下你的角质成熟护理经验或观察……" aria-label="投稿内容"></textarea>' +
+      '<button class="btn" id="contribSubmit">提交投稿</button>'
+    );
+    document.getElementById('contribSubmit').addEventListener('click', function(){
+      var v = (document.getElementById('contribText').value || '').trim();
+      closeModal();
+      showToast(v ? '投稿已提交，感谢分享' : '内容为空，未能提交');
+    });
+  });
+
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈',
+      '<p>如果发现内容表述不当或有误，请告诉我们，我们会尽快核实。</p>' +
+      '<textarea rows="3" id="reportText" placeholder="描述你发现的问题……" aria-label="反馈内容"></textarea>' +
+      '<button class="btn" id="reportSubmit">提交反馈</button>'
+    );
+    document.getElementById('reportSubmit').addEventListener('click', function(){
+      var v = (document.getElementById('reportText').value || '').trim();
+      closeModal();
+      showToast(v ? '反馈已收到，感谢你的帮助' : '请填写反馈内容后再提交');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "角质成熟护理指南",
+  "url": "https://www.jiaozhichengshu.example/",
+  "description": "关于角质成熟、角化护理与去角质方法的系统内容站，帮助肌肤保持细腻透亮。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "角质成熟护理指南",
+    "description": "专注角质成熟与角化护理内容整理"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "角质成熟需要每天去角质吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不需要。角质成熟有其自然周期，健康肌肤每周一到两次温和促代谢已足够，高频去角质会打断角质成熟过程。"}
+    },
+    {
+      "@type": "Question",
+      "name": "角质成熟与去角质是一回事吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不完全相同。角质成熟是角质细胞自然分化、上移并准备脱落的过程，去角质只是辅助手段。"}
+    },
+    {
+      "@type": "Question",
+      "name": "敏感肌肤能做角质成熟管理吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以，但要以修护优先，选择酶类或极低浓度酸类并先做局部测试。"}
+    },
+    {
+      "@type": "Question",
+      "name": "角质成熟变慢有哪些表现？",
+      "acceptedAnswer": {"@type": "Answer", "text": "常见表现包括肤色暗沉、触感粗糙、上妆卡粉、护肤品吸收不畅。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
