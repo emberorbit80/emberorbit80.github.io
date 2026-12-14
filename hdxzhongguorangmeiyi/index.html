@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HDX中国_HDX中国官网_HDX中国品牌服务中心</title>
+<meta name="description" content="HDX中国品牌官方网站，提供HDX中国产品体系、技术方案、服务网络与品牌资讯，覆盖智能连接与数字化体验的一站式支持平台。">
+<meta name="keywords" content="HDX中国,HDX中国官网,HDX中国品牌,HDX中国服务,HDX中国产品">
+<link rel="canonical" href="https://www.hdxchina.example/">
+<meta property="og:title" content="HDX中国_HDX中国官网_HDX中国品牌服务中心">
+<meta property="og:description" content="HDX中国品牌官方网站，提供产品体系、技术方案、服务网络与品牌资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-deep:#1039a8;
+  --brand-soft:#e8efff;
+  --accent:#12b5a0;
+  --accent-soft:#e2f8f4;
+  --ink:#16203a;
+  --ink-2:#3c4a68;
+  --ink-3:#6b7896;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+  --shadow-hover:0 18px 42px rgba(22,32,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid rgba(31,94,255,.45);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92%);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:inline-flex;align-items:center;gap:.5rem;text-decoration:none}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;
+  background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px}
+.primary-nav{width:100%;display:none}
+.primary-nav.open{display:block}
+.primary-nav ul{list-style:none;margin:0;padding:.4rem 0 .9rem;display:flex;flex-direction:column;gap:.2rem}
+.primary-nav a{display:block;padding:.5rem .3rem;color:var(--ink-2);font-weight:600;border-radius:8px}
+.primary-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.header-cta{
+  display:none;margin-left:.4rem;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.15rem;font-weight:700;cursor:pointer;font-size:.92rem;
+}
+.header-cta:hover{background:var(--brand-deep)}
+@media(min-width:768px){
+  .nav-toggle{display:none}
+  .header-inner{flex-wrap:nowrap}
+  .primary-nav{display:block!important;width:auto;margin-left:auto}
+  .primary-nav ul{flex-direction:row;gap:.15rem;padding:0}
+  .primary-nav a{padding:.45rem .7rem;font-size:.94rem}
+  .header-cta{display:inline-block}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(18,181,160,.22),transparent 60%),
+    radial-gradient(760px 380px at 5% 0%,rgba(31,94,255,.22),transparent 62%),
+    linear-gradient(180deg,#eef3ff 0%,#f6f8fd 100%);
+  padding:3rem 0 2.6rem;
+}
+.hero-grid{display:grid;gap:2rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.75rem,4.6vw,2.9rem);line-height:1.28;margin:1rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);margin:0 0 1.4rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,94,255,.32)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.42rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .9rem;box-shadow:var(--shadow);
+  font-size:.8rem;font-weight:700;color:var(--brand-deep);max-width:70%;
+}
+@media(min-width:768px){
+  .hero{padding:4.2rem 0 3.4rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:2.6rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:1024px){
+  .hero-visual img{aspect-ratio:5/4}
+}
+
+/* ---------- generic section ---------- */
+section.block{padding:3.2rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.4rem,2.8vw,1.95rem);margin:0 0 .6rem;line-height:1.35;letter-spacing:-.3px}
+h3{font-size:1.08rem;margin:0 0 .45rem;line-height:1.5}
+.section-head p{color:var(--ink-2);margin:0}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+@media(min-width:640px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:1024px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c8d6ff}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card ul{margin:.6rem 0 0;padding-left:1.05rem;color:var(--ink-2);font-size:.92rem}
+.card li{margin:.22rem 0}
+
+/* ---------- solutions split ---------- */
+.split{display:grid;gap:1.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:16/11;width:100%}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:var(--accent-soft);color:#0a7f70;display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;margin-top:.18rem;
+}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:2.6rem}}
+
+/* ---------- filter + cards ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-card{display:flex;flex-direction:column}
+.news-card .meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem}
+.news-card .meta b{color:var(--accent);font-weight:700}
+.news-card[hidden]{display:none}
+.card-actions{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  background:var(--brand-soft);color:var(--brand-deep);border:1px solid transparent;
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.mini-btn:hover{background:#d6e2ff}
+.mini-btn.active{background:var(--accent);color:#fff}
+.mini-btn.active:hover{background:#0d9a88}
+
+/* ---------- search ---------- */
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-wrap input{
+  flex:1 1 240px;border:1px solid var(--line);border-radius:999px;
+  padding:.7rem 1.1rem;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:3px solid rgba(31,94,255,.35);border-color:var(--brand)}
+.search-hint{font-size:.85rem;color:var(--ink-3);margin:0 0 1.1rem}
+.no-result{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;color:var(--ink-3);font-size:.92rem}
+.no-result.show{display:block}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;list-style:none;font-size:.98rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1}
+.faq-item[open] summary::after{content:"–"}
+.faq-item summary:hover{background:#f1f5ff}
+.faq-item .faq-body{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#1aa9c9);
+  color:#fff;border-radius:24px;padding:2.4rem 1.6rem;box-shadow:var(--shadow-hover);
+  display:grid;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .5rem}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;border:0;border-radius:999px;padding:.75rem 1.1rem;font-size:.95rem;
+}
+.cta-form .btn{background:#fff;color:var(--brand-deep)}
+.cta-form .btn:hover{background:#eaf1ff;color:var(--brand-deep)}
+.form-msg{font-size:.86rem;font-weight:700;color:#c9fff4;min-height:1.2em}
+@media(min-width:900px){.cta-band{grid-template-columns:1.1fr .9fr;padding:2.8rem 2.6rem}}
+
+/* ---------- about / footer ---------- */
+.about-grid{display:grid;gap:1rem}
+@media(min-width:768px){.about-grid{grid-template-columns:repeat(2,1fr)}}
+.site-footer{background:#0f1730;color:#c7d1e8;padding:2.6rem 0 1.6rem;margin-top:1rem;font-size:.92rem}
+.footer-grid{display:grid;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c7d1e8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-brand .logo{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#93a1c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.5fr 1fr 1fr}}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0f1730;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:all .26s ease;z-index:100;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.05rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">HD</span>HDX中国</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#products">产品体系</a></li>
+        <li><a href="#solutions">解决方案</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#service">服务网络</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="headerCta">预约咨询</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>HDX中国 · 智能连接与数字化体验</span>
+        <h1 id="hero-title">HDX中国，让每一次连接都<em>稳定可控</em></h1>
+        <p class="lead">HDX中国围绕智能连接、数据协同与场景化体验构建完整品牌能力，面向家庭、办公与公共空间提供可落地的产品与服务组合，帮助用户以更低的门槛获得持续在线的数字化体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品体系</a>
+          <a class="btn btn-ghost" href="#service">查找服务网点</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>320+</b><span>城市服务覆盖</span></div>
+          <div class="stat"><b>48h</b><span>平均响应时效</span></div>
+          <div class="stat"><b>99.95%</b><span>平台稳定运行</span></div>
+          <div class="stat"><b>12年</b><span>行业深耕经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="HDX中国团队在明亮办公空间内协作调试智能连接设备的场景" loading="eager" width="1200" height="900">
+        <div class="hero-badge">HDX中国 · 一体化连接体验</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌介绍</span>
+        <h2 id="about-title">HDX中国是谁：以稳定连接为核心的品牌服务体系</h2>
+        <p>HDX中国并非单一产品品牌，而是一套围绕连接质量、服务效率与体验一致性构建的完整体系。品牌以工程能力为底座，以用户真实场景为出发点，持续把复杂技术转化为可感知的日常体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">稳</div>
+          <h3>连接稳定性优先</h3>
+          <p>HDX中国把稳定性视为第一指标，从硬件选型、链路冗余到运维监控层层把关，减少断连与抖动带来的体验损耗，让长期运行成为默认状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">快</div>
+          <h3>响应效率可衡量</h3>
+          <p>HDX中国建立分级响应机制，常见咨询当日回复，现场问题按区域调度，服务过程可追踪、结果可回访，让每一次求助都有明确的时间预期。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">透</div>
+          <h3>体验过程更透明</h3>
+          <p>从选型建议到交付验收，HDX中国用清单化方式呈现每一步动作，用户清楚知道当前进度、下一步安排与可选项，减少信息不对称带来的顾虑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="block" id="products" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">产品体系</span>
+        <h2 id="products-title">HDX中国四大产品线，覆盖从接入到管理的完整链路</h2>
+        <p>按场景划分而非按型号堆叠，是HDX中国产品体系的基本逻辑。用户可以先确定使用场景，再选择匹配的能力组合，避免过度配置与能力闲置。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>接入系列：让入口更简单</h3>
+          <p>面向家庭与小型办公空间的接入类产品，强调即插即用与自动适配，减少配置步骤，同时保留必要的自定义空间。</p>
+          <ul>
+            <li>支持多终端同时接入与自动分配</li>
+            <li>可视化状态提示，异常一目了然</li>
+            <li>适配常见空间结构，安装不挑环境</li>
+          </ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="86">♡ 有用 <span class="like-count">86</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>中枢系列：让管理更集中</h3>
+          <p>HDX中国中枢系列把分散设备纳入统一视图，支持分组、权限与策略下发，适合需要长期维护与多人协作的场景。</p>
+          <ul>
+            <li>统一管理界面，跨设备状态汇总</li>
+            <li>策略模板复用，降低重复配置成本</li>
+            <li>操作留痕，便于回溯与责任界定</li>
+          </ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="142">♡ 有用 <span class="like-count">142</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>体验系列：让交互更自然</h3>
+          <p>围绕使用者的真实感受设计，HDX中国体验系列关注启动速度、提示语言与操作路径，让技术细节退到背后。</p>
+          <ul>
+            <li>关键操作三步内完成</li>
+            <li>状态反馈清晰，减少反复确认</li>
+            <li>界面层级简洁，长辈也能上手</li>
+          </ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="97">♡ 有用 <span class="like-count">97</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>服务系列：让保障更持续</h3>
+          <p>HDX中国服务系列把交付之后的长期支持纳入产品视野，通过定期巡检、远程协助与备件保障，延长整体使用周期。</p>
+          <ul>
+            <li>定期健康检查与优化建议</li>
+            <li>远程协助优先，减少等待</li>
+            <li>备件与替换流程标准化</li>
+          </ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="118">♡ 有用 <span class="like-count">118</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="block" id="solutions" aria-labelledby="solutions-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">解决方案</span>
+        <h2 id="solutions-title">从住宅到园区，HDX中国按空间规模提供分层方案</h2>
+        <p>HDX中国认为，方案的价值不在于配置清单有多长，而在于是否与空间、人数与使用节奏相匹配。以下三类典型场景，覆盖了多数用户的真实需求。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1100&q=80" alt="HDX中国为现代办公空间部署的连接中枢与协作工位实景" loading="lazy" width="1100" height="756">
+        <div>
+          <h3>办公协作场景：稳定优先，兼顾弹性</h3>
+          <p>工位密度高、并发请求集中是办公场景的典型特征。HDX中国在此类场景中优先保障核心区域的连接质量，再通过分组策略为会议、访客与临时工位提供弹性空间，避免高峰时段的整体体验下滑。</p>
+          <ul class="checklist">
+            <li>核心工位与公共区域分层管理</li>
+            <li>会议时段自动调整资源分配</li>
+            <li>访客接入限时授权，到期自动回收</li>
+            <li>故障定位到具体节点，缩短排查时间</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3>家庭生活场景：简单配置，长期省心</h3>
+          <p>家庭用户更关心的是稳定与易用，而不是参数细节。HDX中国家庭方案以一次配置、长期少干预为目标，把复杂的策略藏在后台，让家庭成员打开设备即可使用，减少反复求助。</p>
+          <ul class="checklist">
+            <li>一键初始化，减少手动设置步骤</li>
+            <li>儿童与访客模式可随时切换</li>
+            <li>夜间自动优化，降低干扰</li>
+            <li>异常状态以通俗语言提示</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1100&q=80" alt="HDX中国家庭场景中简洁布置的智能连接设备与生活空间" loading="lazy" width="1100" height="756">
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS + SEARCH -->
+  <section class="block" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌资讯</span>
+        <h2 id="news-title">HDX中国动态：产品进展、服务升级与场景实践</h2>
+        <p>持续记录HDX中国在产品迭代、服务网络与用户体验方面的进展，便于关注品牌的朋友快速了解最新变化。</p>
+      </div>
+      <div class="search-wrap">
+        <label class="sr-only" for="newsSearch">搜索HDX中国资讯</label>
+        <input id="newsSearch" type="search" placeholder="输入关键词筛选资讯，如：服务、家庭、办公" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <p class="search-hint" id="searchHint">共 6 条资讯，支持按标题与摘要实时筛选。</p>
+      <div class="filters" role="group" aria-label="资讯分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="产品" aria-pressed="false">产品</button>
+        <button class="chip" data-cat="服务" aria-pressed="false">服务</button>
+        <button class="chip" data-cat="场景" aria-pressed="false">场景</button>
+      </div>
+      <div class="grid grid-3" id="newsGrid">
+        <article class="card news-card" data-cat="产品">
+          <div class="meta"><b>产品</b><span>2026-11-18</span></div>
+          <h3>HDX中国接入系列完成新一轮兼容性优化</h3>
+          <p>本次优化覆盖常见空间结构与多终端并发场景，重点改善首次配置的成功率，并让状态提示更贴近日常表达。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="64">♡ 有用 <span class="like-count">64</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="HDX中国接入系列完成新一轮兼容性优化">复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="服务">
+          <div class="meta"><b>服务</b><span>2026-10-29</span></div>
+          <h3>HDX中国服务网点扩展至更多城市</h3>
+          <p>新增网点重点补充中型城市的现场支持能力，配合远程协助机制，进一步缩短问题处理周期。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="88">♡ 有用 <span class="like-count">88</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="HDX中国服务网点扩展至更多城市">复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="场景">
+          <div class="meta"><b>场景</b><span>2026-10-12</span></div>
+          <h3>家庭场景实践：一次配置如何长期省心</h3>
+          <p>从初始化到日常使用，HDX中国家庭方案通过减少手动步骤与通俗提示，让不同年龄段的成员都能独立操作。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="73">♡ 有用 <span class="like-count">73</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="家庭场景实践：一次配置如何长期省心">复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="产品">
+          <div class="meta"><b>产品</b><span>2026-09-24</span></div>
+          <h3>HDX中国中枢系列策略模板功能上线</h3>
+          <p>策略模板将常见配置组合固化为可复用方案，减少重复设置，让多人协作场景的交接更顺畅。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="51">♡ 有用 <span class="like-count">51</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="HDX中国中枢系列策略模板功能上线">复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="场景">
+          <div class="meta"><b>场景</b><span>2026-09-05</span></div>
+          <h3>办公协作场景：高峰时段的资源调度思路</h3>
+          <p>HDX中国在办公场景中采用分层管理思路，核心区域优先保障，公共区域弹性分配，减少相互挤占。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="66">♡ 有用 <span class="like-count">66</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="办公协作场景：高峰时段的资源调度思路">复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-cat="服务">
+          <div class="meta"><b>服务</b><span>2026-08-21</span></div>
+          <h3>HDX中国发布服务响应时效说明</h3>
+          <p>说明对咨询、远程协助与现场支持三类服务给出时间预期，并明确进度查询与结果回访的方式。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="79">♡ 有用 <span class="like-count">79</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="HDX中国发布服务响应时效说明">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的资讯，请尝试更短的关键词或切换分类。</div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="block" id="service" aria-labelledby="service-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">服务网络</span>
+        <h2 id="service-title">HDX中国服务网络：把支持放在离用户更近的地方</h2>
+        <p>服务能力是HDX中国品牌体验的重要组成部分。通过区域网点、远程协助与标准流程的组合，让问题处理更有序、更可预期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>咨询与选型支持</h3>
+          <p>在购买之前，HDX中国提供场景化选型建议，帮助用户明确需求边界，避免为不需要的能力付费。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>远程协助优先</h3>
+          <p>多数常见问题可通过远程协助快速定位。HDX中国优先安排远程支持，减少上门等待带来的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>现场支持分级调度</h3>
+          <p>需要现场处理的场景，按区域与紧急程度分级调度，并在关键节点同步进度，让用户心里有数。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>定期健康检查</h3>
+          <p>HDX中国建议对长期运行的系统进行定期检查，提前发现潜在风险，把被动维修转变为主动维护。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>备件与替换标准</h3>
+          <p>备件调用与替换流程标准化，减少沟通往返，让维修过程更清晰，也便于后续追溯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>结果回访机制</h3>
+          <p>服务完成后进行结果回访，确认问题是否真正解决，并把反馈纳入后续优化，形成闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">与HDX中国一起，规划更稳定的连接体验</h2>
+          <p>留下联系方式，我们会根据你的空间规模与使用节奏，给出可执行的配置建议与服务安排。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label class="sr-only" for="contact">联系方式</label>
+          <input id="contact" name="contact" type="text" placeholder="手机号或邮箱" autocomplete="email">
+          <button class="btn" type="submit">预约咨询</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于HDX中国，你可能想了解这些</h2>
+        <p>整理用户咨询频率较高的问题，帮助你在接触HDX中国之前先建立清晰预期。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>HDX中国的产品适合哪些使用场景？</summary>
+          <div class="faq-body">HDX中国产品体系按场景划分，覆盖家庭生活、办公协作与公共空间等常见环境。用户可以先用空间规模、使用人数与并发强度三个维度描述需求，再选择对应的接入、中枢或体验系列组合，避免配置与需求错位。</div>
+        </details>
+        <details class="faq-item">
+          <summary>选择HDX中国方案前需要准备什么信息？</summary>
+          <div class="faq-body">建议准备空间平面或大致面积、常用终端数量、高峰时段的使用特征，以及是否涉及访客接入。信息越具体，HDX中国给出的建议越贴近实际，也能减少后续调整的成本。</div>
+        </details>
+        <details class="faq-item">
+          <summary>HDX中国服务响应一般需要多久？</summary>
+          <div class="faq-body">HDX中国采用分级响应机制：常见咨询当日回复，多数问题优先通过远程协助处理；需要现场支持的场景按区域与紧急程度调度，并在关键节点同步进度。具体时效会结合所在城市与问题类型说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>长期运行的系统如何保持稳定？</summary>
+          <div class="faq-body">HDX中国建议把定期健康检查纳入日常维护，关注设备状态、链路冗余与策略有效性。通过主动检查提前发现风险，比出现问题后再处理更节省时间，也更有利于延长整体使用周期。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何获取HDX中国的最新资讯？</summary>
+          <div class="faq-body">可以关注本页的品牌资讯区域，HDX中国会持续更新产品进展、服务升级与场景实践内容。也可以使用页面上方的搜索与分类筛选，快速定位你关心的方向。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT BOTTOM -->
+  <section class="block" aria-labelledby="brand-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌理念</span>
+        <h2 id="brand-title">HDX中国坚持的三件事</h2>
+        <p>稳定、透明、可持续，是HDX中国在每一次交付中反复检验的三个标准。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <h3>把稳定当作基础能力</h3>
+          <p>HDX中国不把稳定当作卖点，而把它视为基础能力。只有在稳定之上，速度、功能与体验才有讨论的意义。</p>
+        </article>
+        <article class="card">
+          <h3>把透明当作沟通方式</h3>
+          <p>进度、边界与可选方案都清晰呈现，是HDX中国与用户建立长期信任的方式，也减少了不必要的反复确认。</p>
+        </article>
+        <article class="card">
+          <h3>把可持续当作长期目标</h3>
+          <p>HDX中国关注整体使用周期而非单次交付，通过维护、优化与合理替换，让系统在更长时间内保持良好状态。</p>
+        </article>
+        <article class="card">
+          <h3>把场景当作设计起点</h3>
+          <p>从真实场景出发，而不是从参数表出发。HDX中国希望用户感受到的是顺手，而不是复杂。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark">HD</span>HDX中国</a>
+        <p style="margin-top:.8rem;max-width:30em">HDX中国品牌官方网站，提供产品体系、解决方案、服务网络与品牌资讯，帮助用户构建稳定可控的连接体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#products">产品体系</a></li>
+          <li><a href="#solutions">解决方案</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与联系</h3>
+        <ul>
+          <li><a href="#service">服务网络</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">预约咨询</a></li>
+          <li><a href="#news">资讯筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HDX中国 · 品牌官方网站</span>
+      <span>关键词：HDX中国 · HDX中国官网 · HDX中国品牌</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"HDX中国",
+  "alternateName":"HDX China",
+  "url":"https://www.hdxchina.example/",
+  "description":"HDX中国品牌官方网站，提供产品体系、技术方案、服务网络与品牌资讯，覆盖智能连接与数字化体验的一站式支持平台。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"HDX中国官网",
+  "url":"https://www.hdxchina.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.hdxchina.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* ---------- header cta ---------- */
+  document.getElementById('headerCta').addEventListener('click', function(){
+    var cta = document.getElementById('contact');
+    if(cta){
+      cta.scrollIntoView({behavior:'smooth', block:'center'});
+      setTimeout(function(){ cta.focus(); }, 420);
+    }
+  });
+
+  /* ---------- like buttons ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var countEl = btn.querySelector('.like-count');
+      var active = btn.classList.toggle('active');
+      var cur = parseInt(countEl.textContent, 10) || base;
+      countEl.textContent = active ? cur + 1 : (cur > base ? cur - 1 : base);
+      btn.firstChild.textContent = active ? '♥ 已赞 ' : '♡ 有用 ';
+      toast(active ? '已记录你的反馈，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* ---------- favorite buttons ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      toast(active ? '已加入收藏，可在浏览器中查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- copy buttons ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || 'HDX中国品牌资讯';
+      var done = function(){ toast('链接已复制：' + text); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ toast('复制失败，请手动选择文本'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ toast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- news filter ---------- */
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filters .chip'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    newsCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var visible = okCat && okKw;
+      card.hidden = !visible;
+      if(visible) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+    searchHint.textContent = '共 ' + newsCards.length + ' 条资讯，当前显示 ' + shown + ' 条' + (kw ? '，关键词：“' + searchInput.value.trim() + '”' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按当前条件筛选资讯');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* ---------- cta form ---------- */
+  var ctaForm = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('contact').value.trim();
+    if(!val){
+      formMsg.textContent = '请填写手机号或邮箱，方便我们联系你。';
+      return;
+    }
+    var isPhone = /^1[3-9]\d{9}$/.test(val);
+    var isMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!isPhone && !isMail){
+      formMsg.textContent = '联系方式格式似乎不正确，请检查后重试。';
+      return;
+    }
+    formMsg.textContent = '提交成功，HDX中国顾问将尽快与你联系。';
+    document.getElementById('contact').value = '';
+    toast('预约信息已提交，感谢关注HDX中国');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
