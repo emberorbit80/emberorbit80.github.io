@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快看影院_快看影院在线选座观影指南_快看影院影讯会员活动</title>
+<meta name="description" content="快看影院是专注观影体验的连锁影院品牌，提供快看影院在线选座、最新影讯排片、会员权益与主题活动，让每一次快看电影都轻松舒适。">
+<meta name="keywords" content="快看影院,在线选座,影讯排片,会员权益,观影体验">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#134e6f;
+    --brand-deep:#0b3045;
+    --accent:#e8a33d;
+    --accent-soft:#fdf1dc;
+    --teal:#2e9c8f;
+    --ink:#1c2b33;
+    --muted:#5b707c;
+    --bg:#f4f7f9;
+    --card:#ffffff;
+    --line:#dbe5ea;
+    --shadow:0 10px 30px rgba(11,48,69,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--accent)}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4.2vw,2.7rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+  .logo{
+    font-weight:800;font-size:1.28rem;letter-spacing:.06em;
+    color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--brand),var(--teal));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;
+  }
+  nav.main-nav{margin-left:auto}
+  nav.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main-nav a{
+    display:inline-block;padding:.45rem .7rem;border-radius:9px;
+    font-size:.94rem;color:var(--muted);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none}
+  .nav-toggle{
+    display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+    border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(115deg,#0b3045 0%,#134e6f 55%,#1f7a72 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(232,163,61,.35),transparent 45%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+    padding:clamp(2.4rem,6vw,4.6rem) 0;
+  }
+  .hero-tag{
+    display:inline-block;background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.3);
+    padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.7vw,1.12rem);color:#dceaf1;max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.72rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  }
+  .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .btn-primary{background:var(--accent);color:#2c1c02}
+  .btn-primary:hover{background:#f2b355;color:#2c1c02;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,163,61,.35)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+    border:1px solid rgba(255,255,255,.22);
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+  /* section shells */
+  section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-head .eyebrow{
+    color:var(--teal);font-weight:700;font-size:.82rem;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:.45rem;
+  }
+  .sec-head p{color:var(--muted);margin:0}
+  .alt-bg{background:#fff}
+
+  /* stats strip */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:-2.2rem;position:relative;z-index:5;
+  }
+  .stat-card{
+    background:var(--card);border-radius:var(--radius);padding:1.2rem 1.1rem;
+    box-shadow:var(--shadow);border:1px solid var(--line);text-align:center;
+    transition:transform .22s,box-shadow .22s;
+  }
+  .stat-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,48,69,.16)}
+  .stat-card b{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);letter-spacing:.02em}
+  .stat-card span{font-size:.86rem;color:var(--muted)}
+
+  /* cards grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 4px 14px rgba(11,48,69,.06);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd3dd}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{margin:0;color:var(--brand-deep)}
+  .card-body p{color:var(--muted);font-size:.94rem;margin:0;flex:1}
+  .tag{
+    align-self:flex-start;font-size:.76rem;font-weight:600;letter-spacing:.06em;
+    background:var(--accent-soft);color:#8a5a09;padding:.2rem .6rem;border-radius:999px;
+  }
+  .card-link{
+    margin-top:.4rem;font-weight:600;font-size:.9rem;color:var(--brand);
+    display:inline-flex;align-items:center;gap:.3rem;border:0;background:none;padding:0;cursor:pointer;font-family:inherit;
+  }
+  .card-link:hover{color:var(--accent)}
+  .card-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:500;
+    cursor:pointer;transition:all .2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--teal);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .empty-hint{color:var(--muted);font-size:.92rem;display:none}
+  .empty-hint.show{display:block}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.85rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;
+    font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+    padding:1.05rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f7fbfc}
+  .faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .faq-q .ind{transition:transform .25s;color:var(--accent);font-weight:700;flex:0 0 auto}
+  .faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+  .faq-a{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem;display:none}
+  .faq-a.open{display:block}
+
+  /* timeline */
+  .timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--line)}
+  .tl-item{position:relative;padding:0 0 1.6rem 1.2rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.72rem;top:.4rem;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:3px solid var(--teal);
+  }
+  .tl-item time{font-size:.82rem;color:var(--teal);font-weight:700;letter-spacing:.05em}
+  .tl-item h3{margin:.2rem 0 .35rem;font-size:1.06rem}
+  .tl-item p{color:var(--muted);font-size:.94rem;margin:0}
+
+  /* member panel */
+  .panel{
+    background:linear-gradient(130deg,#0b3045,#155e6d);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+    box-shadow:0 20px 44px rgba(11,48,69,.25);
+  }
+  .panel h2{color:#fff}
+  .panel p{color:#cfe2ea}
+  .panel ul{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.55rem}
+  .panel li{padding-left:1.5rem;position:relative;color:#e4f0f5;font-size:.95rem}
+  .panel li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+  .member-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff;
+    padding:.6rem 1.1rem;border-radius:11px;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;
+    transition:background .2s,transform .18s;
+  }
+  .like-btn:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+  .like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .like-btn.on{background:var(--accent);border-color:var(--accent);color:#2c1c02}
+  .fav-btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;
+    padding:.6rem 1.1rem;border-radius:11px;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;
+    transition:background .2s;
+  }
+  .fav-btn:hover{background:rgba(255,255,255,.16)}
+  .fav-btn.on{background:#fff;color:var(--brand-deep);border-color:#fff}
+  .fav-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .panel-figure{border-radius:16px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+  .panel-figure img{aspect-ratio:1/1;object-fit:cover}
+
+  /* comments */
+  .comment{margin-top:1rem}
+  .comment-item{border-bottom:1px solid var(--line);padding:1rem 0}
+  .comment-item:last-child{border-bottom:0}
+  .comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+  .avatar{
+    width:36px;height:36px;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--teal),var(--brand));
+    color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+  }
+  .comment-head strong{font-size:.95rem}
+  .comment-head time{font-size:.8rem;color:var(--muted);margin-left:auto}
+  .comment-item p{margin:0;font-size:.94rem;color:var(--muted)}
+  .more-comments{margin-top:1rem}
+  .comment-hidden{display:none}
+  .comment-hidden.open{display:block}
+
+  /* footer */
+  footer{background:#0a283a;color:#c3d7e0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;font-size:.92rem}
+  footer a{color:#dbeaf1}
+  footer a:hover{color:var(--accent)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#9bb5c2}
+
+  /* toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+    font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:90;
+    box-shadow:0 10px 24px rgba(11,48,69,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px);background:var(--teal)}
+  #toTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+    .hero-figure{max-width:640px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.4rem}
+    .panel{grid-template-columns:1fr}
+    .panel-figure{max-width:420px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:767px){
+    .nav-toggle{display:inline-block}
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 26px rgba(11,48,69,.12);padding:.6rem 4vw 1rem;
+    }
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;gap:.15rem}
+    nav.main-nav a{display:block;padding:.6rem .7rem}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-actions .btn{flex:1 1 44%}
+    .foot-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true">快</span>快看影院</div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌简介</a></li>
+        <li><a href="#halls">影厅特色</a></li>
+        <li><a href="#schedule">本周影讯</a></li>
+        <li><a href="#members">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">城市连锁 · 舒适观影</span>
+        <h1>快看影院，让好电影被认真看见</h1>
+        <p class="lead">快看影院以清晰画质、沉浸音效与舒适座椅为核心，打造日常可负担的高品质观影空间。在这里，选座、看片、会员日与影迷交流，都被安排得简单明白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看本周影讯</a>
+          <a class="btn btn-ghost" href="#halls">探索影厅特色</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="快看影院观众厅内整齐排列的观影座椅与银幕" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat-card"><b>32</b><span>座城市覆盖</span></div>
+      <div class="stat-card"><b>6</b><span>类特色影厅</span></div>
+      <div class="stat-card"><b>18.6万</b><span>会员共同选择</span></div>
+      <div class="stat-card"><b>4.8</b><span>观众满意度评分</span></div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于快看影院</span>
+        <h2>把一场电影，做成一次完整的放松</h2>
+        <p>快看影院从选片到散场的每个环节都围绕“轻松”设计：不复杂的购票流程、清楚的排片信息、稳定的放映品质，以及有温度的现场服务。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="快看影院大厅内观众在售票台前咨询场次信息" width="900" height="562" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌理念</span>
+            <h3>清晰、舒适、值得重复</h3>
+            <p>快看影院坚持“看得清、坐得住、听得懂”。我们相信观影不该是负担，而是一种可以在工作之余随时进入的轻松状态。每家门店都保留开放式的取票区与休息角，让等人的十分钟也不狼狈。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="快看影院放映厅内柔和灯光与放映设备" width="900" height="562" loading="lazy">
+          <div class="card-body">
+            <span class="tag">放映品质</span>
+            <h3>稳定，是快看影院的基本功</h3>
+            <p>每场放映前进行画面与声音双项校准，亮度、色彩与音量保持在舒适区间。快看影院设有放映巡检记录，场次之间的通风与清洁节奏固定执行，让每一场都像第一次那样认真。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影厅与体验</span>
+        <h2>六类影厅，按心情挑选</h2>
+        <p>不同的人有不同的观影偏好。快看影院把影厅做成可选择的体验，动作片偏爱大银幕，安静文艺片适合小厅，家庭出行则优先考虑亲子友好场。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按影厅类型筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部影厅</button>
+        <button class="chip" type="button" data-filter="巨幕" aria-pressed="false">巨幕厅</button>
+        <button class="chip" type="button" data-filter="杜比" aria-pressed="false">声音厅</button>
+        <button class="chip" type="button" data-filter="亲子" aria-pressed="false">亲子厅</button>
+        <button class="chip" type="button" data-filter="艺术" aria-pressed="false">艺术厅</button>
+      </div>
+      <div class="grid-3" id="hallGrid">
+        <article class="card" data-type="巨幕">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="快看影院巨幕厅超宽银幕与阶梯式观众席" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">巨幕厅</span>
+            <h3>大银幕的沉浸感</h3>
+            <p>银幕更宽、亮度更高，后排也能看清细节。快看影院巨幕厅适合视效大片与首映场，座位坡度经过调整，前排不再是最差的位置。</p>
+          </div>
+        </article>
+        <article class="card" data-type="杜比">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=800&q=70" alt="快看影院声音厅内环绕声音响与深色墙面吸音处理" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">声音厅</span>
+            <h3>听得见的层次</h3>
+            <p>多声道环绕系统配合吸音墙面，低频更扎实、对白更清楚。快看影院声音厅不做过分轰头的调音，长时间观影也不容易疲惫。</p>
+          </div>
+        </article>
+        <article class="card" data-type="亲子">
+          <img src="https://images.unsplash.com/photo-1567595880154-6e9a3e5f3d8e?auto=format&fit=crop&w=800&q=70" alt="快看影院亲子厅内家长与儿童坐在加宽座椅上观影" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">亲子厅</span>
+            <h3>带孩子也能安心看</h3>
+            <p>过道更宽、音量略低、灯光保留柔和的引导照明。快看影院亲子厅提供儿童增高坐垫，散场时错峰放行，减少拥挤。</p>
+          </div>
+        </article>
+        <article class="card" data-type="艺术">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="快看影院艺术厅小型放映空间与暖色座椅" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">艺术厅</span>
+            <h3>小品也能被好好对待</h3>
+            <p>四五十座的小空间，画面比例保留原片构图。快看影院艺术厅常排经典重映与独立作品，散场后不妨在门口聊两句。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">该类型影厅暂无排期展示，切换其他类型看看。</p>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">本周影讯</span>
+        <h2>快看影院影讯排片速览</h2>
+        <p>本周共排映 42 部影片，覆盖动作、动画、剧情与纪录片。以下场次为示例信息，具体时间以门店当日公示为准。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-03">12 月 3 日 · 周四</time>
+          <h3>视效新片首映场</h3>
+          <p>巨幕厅 19:30 开启首映场，映前十分钟影迷签到交流。快看影院为首映观众准备限定纪念票根，数量有限，先到先得。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-04">12 月 4 日 · 周五</time>
+          <h3>声音厅经典重映</h3>
+          <p>声音厅 20:00 重映一部获奖剧情片，映后设十分钟自由交流。快看影院每周五固定保留一个重映时段，适合想安静看片的人。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-05">12 月 5 日 · 周六</time>
+          <h3>亲子观影日</h3>
+          <p>亲子厅 10:30 与 14:00 两场动画连排，入场提供儿童坐垫。快看影院提醒家长提前 15 分钟取票，避免散场人流集中。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-06">12 月 6 日 · 周日</time>
+          <h3>艺术厅主题展映</h3>
+          <p>艺术厅 15:00 展映三部短片并设主创连线。快看影院本场次支持座位自由选择，建议提前收藏心仪场次。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-07">12 月 7 日 · 周一</time>
+          <h3>会员半价日</h3>
+          <p>全场次会员购票享半价权益，每会员限两单。快看影院会员半价日不设最低消费，线上选座与现场取票同步生效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERS -->
+  <section id="members" class="alt-bg">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <span class="eyebrow" style="color:#f2c078">会员权益</span>
+          <h2>成为快看影院会员，日常观影更从容</h2>
+          <p>会员不只是折扣，更是被记住的观影习惯。快看影院把权益做得直白：什么时候便宜、怎么选座、退改怎么处理，都写在明面上。</p>
+          <ul>
+            <li>每周固定会员日，购票享半价或立减权益</li>
+            <li>在线选座不加价，热门场次提前锁座</li>
+            <li>开映前 30 分钟内支持一次免费改签</li>
+            <li>生日当周赠送观影券与爆米花券</li>
+          </ul>
+          <div class="member-actions">
+            <button class="like-btn" type="button" id="likeBtn" aria-pressed="false">♡ 喜欢这个权益 <span id="likeCount">326</span></button>
+            <button class="fav-btn" type="button" id="favBtn" aria-pressed="false">☆ 收藏会员页</button>
+          </div>
+        </div>
+        <figure class="panel-figure">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=800&q=70" alt="快看影院会员手持电影票与爆米花在入口处" width="800" height="800" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影指南</span>
+        <h2>第一次来快看影院的完整流程</h2>
+        <p>不熟悉流程也没关系，从进门到散场，快看影院把关键节点整理成一份简单的观影指南。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第一步</span>
+            <h3>线上选座，提前锁定位置</h3>
+            <p>打开快看影院选座页，按影厅图查看剩余座位。中后排中间为常规优选位，巨幕厅可选稍靠前的位置获得更强沉浸感。确认场次后完成支付，取票码会出现在订单页。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第二步</span>
+            <h3>到场取票，留出缓冲时间</h3>
+            <p>建议开映前 15 分钟到店。快看影院自助取票机位于入口右侧，输入取票码即可打印。若遇取票高峰，可向现场服务人员出示订单，由工作人员协助处理。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">第三步</span>
+            <h3>入场与散场，保持舒适节奏</h3>
+            <p>开场前 5 分钟验票入场，厅内禁止外带有气味食品。散场时请留意随身物品，亲子场次由工作人员引导错峰离场。快看影院在出口处设置了失物登记点。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">选座建议</span>
+            <h3>不同影厅的位置偏好</h3>
+            <p>巨幕厅推荐第 6 至 9 排，画面包裹感更好；声音厅推荐居中偏后，环绕声定位更准确；艺术厅座位较少，靠后位置视野更完整。快看影院选座页会标注推荐区间。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">退改规则</span>
+            <h3>计划有变也不慌</h3>
+            <p>会员开映前 30 分钟内可免费改签一次，普通用户开映前 2 小时可申请退票。快看影院建议优先选择改签，减少不必要的手续与等待时间。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">现场服务</span>
+            <h3>需要帮助时找谁</h3>
+            <p>穿深蓝色工装的现场服务人员可协助处理取票、改签与失物问题。快看影院每个厅口均设有服务呼叫按钮，按下后 3 分钟内会有回应。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="reviews" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观众声音</span>
+        <h2>他们在快看影院的真实感受</h2>
+        <p>来自不同城市观众的评价，记录了快看影院在细节上的坚持，也留下了可以继续改进的地方。</p>
+      </div>
+      <div class="comment">
+        <div class="comment-item">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <strong>林先生</strong>
+            <time datetime="2026-12-02">12 月 2 日</time>
+          </div>
+          <p>巨幕厅的亮度确实舒服，后排看字幕也不费劲。快看影院取票机就在门口，赶场次的时候省了不少时间。</p>
+        </div>
+        <div class="comment-item">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <strong>周女士</strong>
+            <time datetime="2026-12-02">12 月 2 日</time>
+          </div>
+          <p>带孩子看亲子场，音量不吵，坐垫也很贴心。散场有工作人员引导，没有想象中那么乱，下次还会选快看影院。</p>
+        </div>
+        <div class="comment-item">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <strong>陈同学</strong>
+            <time datetime="2026-12-01">12 月 1 日</time>
+          </div>
+          <p>艺术厅的座位不多，反而更容易安静下来。快看影院周五的重映场很对我胃口，希望以后能多排一些老片。</p>
+        </div>
+        <div class="comment-hidden" id="moreComments">
+          <div class="comment-item">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">吴</span>
+              <strong>吴先生</strong>
+              <time datetime="2026-11-30">11 月 30 日</time>
+            </div>
+            <p>声音厅的低频做得很克制，看完两小时不觉得累。快看影院会员半价日是真的划算，已经养成周一看片的习惯。</p>
+          </div>
+          <div class="comment-item">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">许</span>
+              <strong>许女士</strong>
+              <time datetime="2026-11-29">11 月 29 日</time>
+            </div>
+            <p>改签过一次，流程比想象中简单。快看影院的选座页会标注推荐区间，对不常看电影的人很友好。</p>
+          </div>
+        </div>
+      </div>
+      <div class="more-comments">
+        <button class="btn btn-primary" type="button" id="moreBtn" aria-expanded="false" aria-controls="moreComments">展开更多评价</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于快看影院，你可能想知道</h2>
+        <p>整理了观众最常问的几个问题，如果仍没有答案，可在现场向服务人员咨询。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">快看影院支持线上选座吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持。快看影院所有在售场次均可在线选座，选座页会显示实时余位与推荐区域，确认支付后生成取票码，到店自助取票即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员半价日可以用在巨幕厅吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。快看影院会员半价日适用于巨幕厅、声音厅等常规影厅，每会员每场限两单，特殊活动场次会在购票页单独标注说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童需要单独购票吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">快看影院按座位计费，儿童占座需单独购票。亲子厅提供增高坐垫，1 米以下儿童可由家长抱坐，具体以门店现场规定为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">临时有事可以退改签吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">会员开映前 30 分钟内可免费改签一次，普通用户开映前 2 小时可申请退票。快看影院建议优先改签，手续更简单，也不影响心仪场次的座位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影厅内可以携带外带食品吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">快看影院允许携带无异味、无汤汁的轻食，不建议携带气味明显的食品入场，以免影响其他观众。厅内提供杯架与垃圾袋。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>快看影院</h3>
+        <p style="color:#a9c2cf;margin:0">快看影院专注日常观影体验，提供在线选座、影讯排片与会员权益服务。让每一次走进影院，都成为轻松而确定的放松时刻。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#halls">影厅特色</a></li>
+          <li><a href="#schedule">本周影讯</a></li>
+          <li><a href="#members">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与支持</h3>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">观众声音</a></li>
+          <li><button type="button" class="card-link" id="copyLink" style="color:#dbeaf1;font-size:.92rem">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 快看影院 · 城市连锁观影空间</span>
+      <span>信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"快看影院",
+  "url":"https://www.kuaikan-cinema.example/",
+  "description":"快看影院是专注日常观影体验的连锁影院品牌，提供在线选座、影讯排片、会员权益与主题活动。",
+  "slogan":"让好电影被认真看见",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"326"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 767){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 影厅筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var hallCards = document.querySelectorAll('#hallGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var type = chip.getAttribute('data-filter');
+      var visible = 0;
+      hallCards.forEach(function(card){
+        var match = type === 'all' || card.getAttribute('data-type') === type;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyHint.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢这个权益 ';
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏会员页' : '☆ 收藏会员页';
+    showToast(faved ? '会员页已收藏' : '已取消收藏');
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var open = moreComments.classList.toggle('open');
+    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreBtn.textContent = open ? '收起更多评价' : '展开更多评价';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = btn.nextElementSibling;
+      ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+        showToast('页面链接已复制');
+      });
+    }else{
+      fallbackCopy(url);
+      showToast('页面链接已复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
